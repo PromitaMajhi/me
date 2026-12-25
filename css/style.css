@@ -1727,3 +1727,10 @@ body.t-dark .project-modal .modal-content { background: hsl(240, 8%, 21%); }
 body.t-dark .project-modal .btn-close { filter: invert(1); }
 .project-modal .modal-header, .project-modal .modal-footer { border-color: var(--border-color-1); }
 .project-modal .modal-title { margin: 0; font-size: 20px; }
+
+/* ===== Hero buttons and education ===== */
+.banner-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 767px) { .banner-actions { justify-content: center; } }
+.education-item { display: flex; align-items: center; gap: 24px; }
+.education-icon { flex: 0 0 64px; height: 64px; border-radius: 50%; background: var(--main-color); color: var(--WHITE); display: flex; align-items: center; justify-content: center; font-size: 26px; }
+.education-date { color: var(--main-color); font-weight: 500; margin-bottom: 8px; }

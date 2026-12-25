@@ -374,3 +374,17 @@ function themeGlassEffect(){
     }
 }
 themeGlassEffect();
+
+/*--------- contact form: opens the visitor's email app with the message filled in --------- */
+function contactForm(){
+    const form = document.querySelector(".js-contact-form");
+    if(!form) return;
+
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const data = new FormData(form);
+        const body = `${data.get("message")}\n\n${data.get("name")}\n${data.get("email")}`;
+        window.location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(data.get("subject"))}&body=${encodeURIComponent(body)}`;
+    });
+}
+contactForm();
