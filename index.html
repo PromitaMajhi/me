@@ -207,58 +207,63 @@
         </div>
 
         <div class="row">
-          <!-- Project 1 -->
-          <div class="col-md-4 mb-4">
+          <div class="col-md-6 mb-4">
             <div class="portfolio-item">
-              <div class="portfolio-img">
-                <img src="./screenshots/1. home page.png" alt="Home Page Project">
-              </div>
+              <button type="button" class="portfolio-img" data-bs-toggle="modal" data-bs-target="#preview-tripsplit" aria-label="Preview TripSplit Pro">
+                <img src="./img/projects/tripsplit.jpg" alt="TripSplit Pro preview">
+                <span class="preview-tag"><i class="fas fa-eye"></i> Preview</span>
+              </button>
               <div class="portfolio-info">
-                <h3>Portfolio Website</h3>
-                <p>Personal Portfolio</p>
-                <a href="https://github.com/PromitaMajhi" target="_blank" class="btn-link">View Project</a>
+                <h3>TripSplit Pro</h3>
+                <p class="mb-1">Expense splitting web app for group trips</p>
+                <p class="project-tech">JavaScript, CSS, HTML</p>
+                <a href="https://github.com/PromitaMajhi/TripSplit-Pro" target="_blank" rel="noopener" class="btn-link">View Code</a>
               </div>
             </div>
           </div>
 
-          <!-- Project 2 -->
-          <div class="col-md-4 mb-4">
+          <div class="col-md-6 mb-4">
             <div class="portfolio-item">
-              <div class="portfolio-img">
-                <img src="./screenshots/2. courses page.png" alt="Course Page Project">
-              </div>
+              <button type="button" class="portfolio-img" data-bs-toggle="modal" data-bs-target="#preview-glowai" aria-label="Preview GlowAI">
+                <img src="./img/projects/glowai.jpg" alt="GlowAI preview">
+                <span class="preview-tag"><i class="fas fa-eye"></i> Preview</span>
+              </button>
               <div class="portfolio-info">
-                <h3>Course Platform</h3>
-                <p>Learning Management System</p>
-                <a href="https://github.com/PromitaMajhi" target="_blank" class="btn-link">View Project</a>
+                <h3>GlowAI</h3>
+                <p class="mb-1">AI powered skincare assistant app</p>
+                <p class="project-tech">Flutter, Node.js, MongoDB, OpenAI</p>
+                <a href="https://github.com/PromitaMajhi/GlowAI" target="_blank" rel="noopener" class="btn-link">View Code</a>
               </div>
             </div>
           </div>
 
-          <!-- Project 3 -->
-          <div class="col-md-4 mb-4">
+          <div class="col-md-6 mb-4">
             <div class="portfolio-item">
-              <div class="portfolio-img">
-                <img src="./screenshots/6. contact page.png" alt="Contact Page Project">
-              </div>
+              <button type="button" class="portfolio-img" data-bs-toggle="modal" data-bs-target="#preview-tripg" aria-label="Preview TripG">
+                <img src="./img/projects/tripg.jpg" alt="TripG preview">
+                <span class="preview-tag"><i class="fas fa-eye"></i> Preview</span>
+              </button>
               <div class="portfolio-info">
-                <h3>Contact Form</h3>
-                <p>Web Component</p>
-                <a href="https://github.com/PromitaMajhi" target="_blank" class="btn-link">View Project</a>
+                <h3>TripG</h3>
+                <p class="mb-1">Vadodara tour and route navigator</p>
+                <p class="project-tech">Next.js, TypeScript, Supabase</p>
+                <a href="https://trip-g.vercel.app" target="_blank" rel="noopener" class="btn-link me-3">Live Demo</a>
+                <a href="https://github.com/PromitaMajhi/TripG" target="_blank" rel="noopener" class="btn-link">View Code</a>
               </div>
             </div>
           </div>
 
-          <!-- Project 4 (Optional based on screenshot having 4ish items) -->
-          <div class="col-md-4 mb-4">
+          <div class="col-md-6 mb-4">
             <div class="portfolio-item">
-              <div class="portfolio-img">
-                <img src="./screenshots/5. sign up page.png" alt="Sign Up Page Project">
-              </div>
+              <button type="button" class="portfolio-img" data-bs-toggle="modal" data-bs-target="#preview-pnf" aria-label="Preview Priti Nourishment Foundation">
+                <img src="./img/projects/pnf.jpg" alt="Priti Nourishment Foundation preview">
+                <span class="preview-tag"><i class="fas fa-eye"></i> Preview</span>
+              </button>
               <div class="portfolio-info">
-                <h3>Sign Up Flow</h3>
-                <p>Authentication UI</p>
-                <a href="https://github.com/PromitaMajhi" target="_blank" class="btn-link">View Project</a>
+                <h3>Priti Nourishment Foundation</h3>
+                <p class="mb-1">Website for a youth-led nutrition foundation</p>
+                <p class="project-tech">HTML, CSS, JavaScript</p>
+                <a href="https://github.com/PromitaMajhi/Priti-Nourishment-Foundation---PNF" target="_blank" rel="noopener" class="btn-link">View Code</a>
               </div>
             </div>
           </div>
@@ -362,6 +367,56 @@
 
   </div>
   <!--main warpper end-->
+
+  <!-- project previews -->
+  <div class="modal fade project-modal" id="preview-tripsplit" tabindex="-1" aria-label="TripSplit Pro preview" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title">TripSplit Pro</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0"><img src="./img/projects/tripsplit.jpg" alt="TripSplit Pro screenshot" class="w-100"></div>
+        <div class="modal-footer"><a href="https://github.com/PromitaMajhi/TripSplit-Pro" target="_blank" rel="noopener" class="btn btn-theme">View Code</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade project-modal" id="preview-glowai" tabindex="-1" aria-label="GlowAI preview" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title">GlowAI</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0"><img src="./img/projects/glowai.jpg" alt="GlowAI screenshot" class="w-100"></div>
+        <div class="modal-footer"><a href="https://github.com/PromitaMajhi/GlowAI" target="_blank" rel="noopener" class="btn btn-theme">View Code</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade project-modal" id="preview-tripg" tabindex="-1" aria-label="TripG preview" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title">TripG</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0"><img src="./img/projects/tripg.jpg" alt="TripG screenshot" class="w-100"></div>
+        <div class="modal-footer"><a href="https://trip-g.vercel.app" target="_blank" rel="noopener" class="btn btn-theme">Live Demo</a><a href="https://github.com/PromitaMajhi/TripG" target="_blank" rel="noopener" class="btn btn-theme">View Code</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="modal fade project-modal" id="preview-pnf" tabindex="-1" aria-label="Priti Nourishment Foundation preview" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title">Priti Nourishment Foundation</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0"><img src="./img/projects/pnf.jpg" alt="Priti Nourishment Foundation screenshot" class="w-100"></div>
+        <div class="modal-footer"><a href="https://github.com/PromitaMajhi/Priti-Nourishment-Foundation---PNF" target="_blank" rel="noopener" class="btn btn-theme">View Code</a></div>
+      </div>
+    </div>
+  </div>
 
   <!-- style switcher start -->
   <div class="style-switcher js-style-switcher">

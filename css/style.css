@@ -1714,3 +1714,16 @@ body.t-dark .service-card:not(.active) .icon-wrapper { background: hsl(240, 9%, 
     .services-grid { grid-template-columns: 1fr; }
     .banner-section { min-height: 0; text-align: center; }
 }
+
+/* ===== Project previews ===== */
+#projects .col-md-6 { width: 50%; }
+@media (max-width: 767px) { #projects .col-md-6 { width: 100%; } }
+button.portfolio-img { display: block; position: relative; border: 0; padding: 0; background: none; cursor: zoom-in; height: auto; aspect-ratio: 16 / 9; }
+.portfolio-img img { object-position: top center; }
+.preview-tag { position: absolute; right: 12px; bottom: 12px; background: var(--main-color); color: #fff; font-size: 13px; padding: 4px 12px; border-radius: 20px; }
+.project-tech { font-size: 13px; opacity: 0.75; }
+.project-modal .modal-content { background: var(--select-box-bg-color); color: var(--black-70); overflow: hidden; }
+body.t-dark .project-modal .modal-content { background: hsl(240, 8%, 21%); }
+body.t-dark .project-modal .btn-close { filter: invert(1); }
+.project-modal .modal-header, .project-modal .modal-footer { border-color: var(--border-color-1); }
+.project-modal .modal-title { margin: 0; font-size: 20px; }
